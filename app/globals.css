@@ -1,0 +1,18 @@
+:root {
+  --mat: #1b5e4f; --mat-deep: #124438; --mat-line: #f3dc6b;
+  --paper: #ffffff; --sheet: #e6ecee; --rule: #c9d3d6;
+  --ink: #14231f; --ink-soft: #51625d; --coral: #ff6f61;
+}
+* { box-sizing: border-box; margin: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { font-family: var(--font), system-ui, sans-serif; color: var(--ink); background: var(--sheet); line-height: 1.5; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+a { color: inherit; }
+ul { list-style: none; padding: 0; }
+svg { display: block; }
+h1, h2 { line-height: 1.05; letter-spacing: -.02em; text-wrap: balance; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; box-shadow: 0 0 0 2px #fff; }
+
+.drop { animation: drop .32s cubic-bezier(.2, .9, .3, 1.15); transform-origin: 200px 180px; }
+@keyframes drop { from { transform: translateY(-26px) rotate(-3deg); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

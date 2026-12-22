@@ -1,0 +1,52 @@
+.cta { display: inline-block; background: var(--coral); color: var(--ink); font-weight: 700; font-size: 1.125rem; text-decoration: none; padding: .85rem 1.6rem; border-radius: 6px; transition: background .15s; }
+.cta:hover { background: #ff8a7e; }
+
+.hero {
+  display: grid; grid-template-columns: minmax(20rem, 5fr) 7fr; min-height: min(100svh, 60rem); overflow: hidden; color: #fff;
+  background-color: var(--mat);
+  background-image:
+    linear-gradient(rgb(243 220 107 / .17) 2px, transparent 2px), linear-gradient(90deg, rgb(243 220 107 / .17) 2px, transparent 2px),
+    linear-gradient(rgb(243 220 107 / .07) 1px, transparent 1px), linear-gradient(90deg, rgb(243 220 107 / .07) 1px, transparent 1px);
+  background-size: 120px 120px, 120px 120px, 24px 24px, 24px 24px;
+}
+.hero-copy { align-self: center; padding: 2rem 0 2rem clamp(1.25rem, 5vw, 5rem); position: relative; z-index: 1; }
+.wordmark { font-weight: 700; font-size: 1.25rem; color: var(--mat-line); }
+.hero h1 { font-size: clamp(3rem, 6.4vw, 6rem); font-weight: 800; margin: .75rem 0 1.25rem; }
+.hero-copy > p:not(.wordmark) { font-size: 1.2rem; max-width: 32ch; margin-bottom: 2rem; }
+.sheet { position: relative; height: min(100svh, 60rem); min-height: 34rem; width: min(100%, 52rem); justify-self: center; }
+.sheet-doll { position: absolute; inset: 4% 0; margin: auto; height: 92%; }
+.scrap { position: absolute; transform: rotate(var(--r)); transition: transform .2s, opacity .2s; }
+.scrap svg { width: 100%; height: auto; filter: drop-shadow(0 3px 3px rgb(0 20 14 / .35)); }
+.scrap:hover { transform: rotate(0) scale(1.05); }
+.scrap[aria-pressed="true"] { opacity: .3; }
+.scrap-0 { width: 21%; left: 5%; top: 7%; --r: -8deg; }
+.scrap-1 { width: 17%; right: 7%; top: 8%; --r: 7deg; }
+.scrap-2 { width: 13%; left: 23%; top: 61%; --r: -12deg; }
+.scrap-3 { width: 17%; left: 4%; top: 69%; --r: 6deg; }
+.scrap-4 { width: 22%; right: 4%; top: 48%; --r: -6deg; }
+.scrap-5 { width: 11%; right: 13%; top: 82%; --r: 10deg; }
+
+.looks, .closing { padding: clamp(4rem, 9vw, 7rem) clamp(1.25rem, 5vw, 5rem); }
+.landing h2 { font-size: clamp(2rem, 4vw, 3.25rem); font-weight: 800; }
+.landing h2 + p { font-size: 1.125rem; margin-top: .75rem; max-width: 48ch; }
+.looks ul { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; margin-top: 2.5rem; }
+.looks a { display: block; text-decoration: none; font-weight: 600; font-size: 1.125rem; }
+.looks a svg { width: 100%; height: auto; border: 8px solid #fff; border-radius: 4px; transition: transform .2s; }
+.looks a:hover svg { transform: translateY(-6px); }
+.looks a span { display: block; margin-top: .75rem; }
+
+.fabrics-band { background: var(--mat-line); padding: clamp(3.5rem, 7vw, 6rem) clamp(1.25rem, 5vw, 5rem); display: grid; grid-template-columns: 1fr 2fr; gap: 3rem; align-items: center; }
+.fabrics-band ul { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1rem; text-align: center; font-weight: 600; }
+.fabrics-band svg { width: 100%; height: auto; margin-bottom: .75rem; }
+.closing .cta { margin-top: 2rem; }
+
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr; }
+  .hero-copy { padding: 1.5rem 1.25rem 0; }
+  .hero h1 { margin: .5rem 0 .75rem; }
+  .hero-copy > p:not(.wordmark) { margin-bottom: 1.25rem; font-size: 1.1rem; }
+  .sheet { height: 34rem; }
+  .looks ul { grid-template-columns: 1fr 1fr; }
+  .fabrics-band { grid-template-columns: 1fr; }
+}
+@media (max-width: 520px) { .fabrics-band ul { grid-template-columns: repeat(3, 1fr); } }
